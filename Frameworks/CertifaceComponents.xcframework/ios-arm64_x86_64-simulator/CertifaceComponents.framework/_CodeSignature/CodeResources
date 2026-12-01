@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		t68/fCNihFXH+wpWB0W/k6fl5PI=
+		Hu0Cy5cpLYRYU8o3u0zy6OaNIqc=
 		</data>
 		<key>Inter-Bold.otf</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/CertifaceComponents.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		QfEDe/iuoMlLzEJRWBFh23hBLUQ=
+		FgOeDSnu3QwxQjdGN+b9F8G6XaY=
 		</data>
 		<key>Modules/CertifaceComponents.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/CertifaceComponents.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WYwfnVl/rEABHYhzt3bxrS3S6E4=
+		rmJKQeT9o+QPQKp+qvXvebQ2AXU=
 		</data>
 		<key>Modules/CertifaceComponents.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		QfEDe/iuoMlLzEJRWBFh23hBLUQ=
+		FgOeDSnu3QwxQjdGN+b9F8G6XaY=
 		</data>
 		<key>Modules/CertifaceComponents.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Modules/CertifaceComponents.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5pJ3gSpAvb1yYOA9vv6Q1tsMqy4=
+		xv6wRRf/UuxUaWQeLZlsZEw+n5U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -126,7 +126,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UO8wDkzsHvqLQ6W2Rfj/4eX6lujDQt72eUmDAKs1U+M=
+			/T+Cm+w76fZ1zqRMxN34hmMpjA3GagahYGWM9VxoHnQ=
 			</data>
 		</dict>
 		<key>Modules/CertifaceComponents.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -154,14 +154,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			L3U0bjsGkuId//avCnSE075R1aZ0QJ6/ce3lekZLgv4=
+			ZC+qeC4XJSz1kdbZONGUhOvl3/2+4JxWKBdF/Y7T9aM=
 			</data>
 		</dict>
 		<key>Modules/CertifaceComponents.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UO8wDkzsHvqLQ6W2Rfj/4eX6lujDQt72eUmDAKs1U+M=
+			/T+Cm+w76fZ1zqRMxN34hmMpjA3GagahYGWM9VxoHnQ=
 			</data>
 		</dict>
 		<key>Modules/CertifaceComponents.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -189,7 +189,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X6L6xM6mq/eCIGU7MHsrZVxVoW74LDXBYhZ1cHag22g=
+			iG0kaczZkCDTHSWg2u8/3OgS4ojedzJdcR/JWpzzSPQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

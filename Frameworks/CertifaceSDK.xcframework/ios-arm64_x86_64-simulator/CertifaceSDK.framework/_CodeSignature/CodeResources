@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		640BKoWNM9AXe92wol/z39S7OKY=
+		ejuQKp/dfI7NDhNHsCgzh1K91ps=
 		</data>
 		<key>Headers/CertifaceSDK-Swift.h</key>
 		<data>
@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7jZh3+r6GfXm1JPmub6pTS8YnAE=
+		GbxY/2IBQe+ysgZAmMaM2Txs/B4=
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		C9+8c42ZSEj4bVfEBlUVQogEgXc=
+		lYORLYfoDFzdz1SRYec0IIEN43c=
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5VkjXQ0t0IqB+bXdfTi1Wddayag=
+		NfaTY5oDEWvswJgTrcZfD4w4Mj8=
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cvmOUAuI1MJh+PDORYnhMwgiuJc=
+		f7ckerBBA4Koj5/oRWQJzMaLUuA=
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		C9+8c42ZSEj4bVfEBlUVQogEgXc=
+		lYORLYfoDFzdz1SRYec0IIEN43c=
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Mu3DoaI7xIiS8fH9TvEp2m8Xsdg=
+		JVe+2jG1coMxb1B6SMQO92zXzwg=
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		54rSdTXXDANmqzuzmCN3Rn1TJ0Q=
+		c1v6yN63hJVWA8ndQVq9tqfIcpc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EEOrgxLtFoYnTxUEXElYFU8Mw6XkCqGlhrfYMKobd0c=
+			STl+fcJd4FGsyM7fAUGWGCBjM6d4iyzBo23m74iqvUg=
 			</data>
 		</dict>
 		<key>Headers/CertifaceSDK-Swift.h</key>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oHQuhyt0qLB+JQF/WoDk51j48XyAfWm44YbzFyyrYX8=
+			prbLTvKc/q6a34HEZ1UbvXaUdRwlee2U4aPDon0WBJI=
 			</data>
 		</dict>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -95,7 +95,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zbhlmvPBL7LMs2KMkh5dtfVZ1MilyvJatIDqTJFOnHI=
+			6Tkg/HJP94tsl5y0eQ2Y1M7tiOUFySGbI1ywO9j3tdc=
 			</data>
 		</dict>
 		<key>Modules/CertifaceSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IPU5/fNS/MgSuiD2VbtoIE57BQ56EsSUHHJcYXAAvXo=
+			IedtA4Qe2gedjC63R99eDVZjoVrvYPkdp+YJCh1F6zE=
 			</data>
 		</dict>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oHQuhyt0qLB+JQF/WoDk51j48XyAfWm44YbzFyyrYX8=
+			prbLTvKc/q6a34HEZ1UbvXaUdRwlee2U4aPDon0WBJI=
 			</data>
 		</dict>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -130,7 +130,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TUbRPMgycg0P/v/8rs3z/q6fCcKwOSnZa9Brq836sSY=
+			3ja+5YFwDx5EN+eNj+SJ5Z2ai7y91DXN0Wl9l0IcZo0=
 			</data>
 		</dict>
 		<key>Modules/CertifaceSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SgUd9JEwRo71AvmY6GBDlv4L7y6/WrkXD3G/3zjulmE=
+			PkLKsfMQfXkvnvW3dAwVzfHr0QTxxxAd0Z/p925Qwm0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
