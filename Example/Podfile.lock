@@ -1,13 +1,13 @@
 PODS:
-  - CertifaceModules (3.0.0)
-  - CertifaceSDK (4.0.0):
-    - CertifaceModules (= 3.0.0)
+  - CertifaceModules (3.2.1)
+  - CertifaceSDK (4.3.0):
+    - CertifaceModules (= 3.2.1)
     - CFFortfaceSDK (= 1.9.0)
     - iProov (= 12.5.0)
-    - OILiveness3D_FT (= 9.7.130)
+    - OILiveness3D_FT (= 9.7.142)
   - CFFortfaceSDK (1.9.0)
   - iProov (12.5.0)
-  - OILiveness3D_FT (9.7.130)
+  - OILiveness3D_FT (9.7.142)
 
 DEPENDENCIES:
   - CertifaceModules (from `../`)
@@ -27,11 +27,11 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  CertifaceModules: 06951bebb0e25ef566bc1267ee9790feea79db2b
-  CertifaceSDK: f88003179f5f6a9cfddfcb91396f83a03afe2363
+  CertifaceModules: a64dc860de00edeca88f0e6e42ada249633cb364
+  CertifaceSDK: c86aead8c979d9f837c20ff100e4013a964a8491
   CFFortfaceSDK: eadd8a4a9c664c1d4e01a70dcea18dc0996263bf
   iProov: 17b75b5b2ceb6615cf6f7e835f30a773f28b1644
-  OILiveness3D_FT: 9d2ed98ef288de2a8f08a32e52638c3f19d2f64a
+  OILiveness3D_FT: 21eda892b2f10d334afbadcfb0ae2d539843de5a
 
 PODFILE CHECKSUM: cbf184871017dfe025135cc8d41783d5efa280f3
 
