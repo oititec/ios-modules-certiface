@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		t6mJQSuvDJPr/uJSEEtH5C4QQlY=
+		NqPAPf/WRjP6w5wJTWqXx2+rHyQ=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		K8mgLZSxXqIy5vuaYpHAW7aQIBM=
+		JuIJswVSk+V3n8iCJowKwNG+4Xg=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		sKfgH19XMo3xZ7BAu+Vr0eE2Qn8=
+		4knqfQf+MmBWYp+sTnpWgsHeojE=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		YgddrBHAFJ9PjVLGxdALpFOAfoo=
+		v0rnyrrbZM3UomKkiFtDpFou/KA=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		K8mgLZSxXqIy5vuaYpHAW7aQIBM=
+		JuIJswVSk+V3n8iCJowKwNG+4Xg=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		/AkYD+v/ufJuid2zER6Tx6ZMPHY=
+		0bgmi9LK+yP64cAV4iGCn3Xil/g=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Of1Zyq0iuqS9dS5nFqjDWAVhQ9E=
+		epkJcGz7/GTCK/lMFR6QIJWgJKs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			w1wClWlOXkaRC1RurA9qd/9o+3l2BSRdglYySsvAsdo=
+			txO4zSTAFd171qMFw+4SZ8NOeMAidauYohRE6GJtW1s=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -95,7 +95,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e5Ir0mxPceGkyiScwIgjG6FcQprchj33o1EQpktJ+8s=
+			P1nx3dqw6OA3HXx8OLoTFhagZvben6uXKKKESJstssc=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qLPATZQzkZPCwt8SjwxMan2vdiBPEhU2l7Dy1z276HY=
+			VpMZYuVRA1D3wr7gRuhB4wnDlt9GHSZplHgB/zlIqZ8=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w1wClWlOXkaRC1RurA9qd/9o+3l2BSRdglYySsvAsdo=
+			txO4zSTAFd171qMFw+4SZ8NOeMAidauYohRE6GJtW1s=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -130,7 +130,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F+ucCQH7f8oX/apspHvnbcYAF1AyD61fmGLj9+r77QM=
+			kiugJRrVzIKoKjycXNj2wbbx9Pu49ssABQNxs7YCko8=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0HHlBF59l5WDcKWcdtuVeqDIrfyEt8tbsYfiIjUxyt0=
+			5aXBBEt+qlk1r3n1Nz8Q6mBjmdMeTOrsFF2UvzQXpIc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

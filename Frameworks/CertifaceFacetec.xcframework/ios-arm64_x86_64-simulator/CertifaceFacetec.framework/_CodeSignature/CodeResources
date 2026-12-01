@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		gizDPyPERM5tp21ACsqB/i5XZuE=
+		w4STt/nz2sAl/VgjscejU81R7T0=
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		a8OdYbE1nAL2juD05ZG4xfkbluE=
+		u8hYRISUa2RPkZJVp3qUE4gMZSg=
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		9PtKjM8aOSJ/rswQBdVgdkk996k=
+		71jlyNZIHilbOSwVNgYGmp0BLzg=
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		a8OdYbE1nAL2juD05ZG4xfkbluE=
+		u8hYRISUa2RPkZJVp3qUE4gMZSg=
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		k4WuSRDIMWKRWkMgYD+lOPbsT2g=
+		DdA5gmz45vhnv7oKebl7L50pYVk=
 		</data>
 		<key>Modules/CertifaceFacetec.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -125,7 +125,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yroEdsOJBR6snKKDxsD6MasQbR2CxvLXXjkYvEMsNAw=
+			Ubgh1i4+emdGNfTRnXWtCQ4OFt+c9Fkg8h7CsXpTDpU=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFacetec.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -139,7 +139,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			941Iko4GRk2hW6OIYEZOO5tVzJGdFadYU6J6LRfu3gM=
+			S19IFTV3Y6Zhhhrf8yjJdT5ORb1isGWOO+h3D6XfaYE=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFacetec.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -160,7 +160,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yroEdsOJBR6snKKDxsD6MasQbR2CxvLXXjkYvEMsNAw=
+			Ubgh1i4+emdGNfTRnXWtCQ4OFt+c9Fkg8h7CsXpTDpU=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFacetec.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -174,7 +174,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e1a+987CtTqumhe+nZMgXMTPj6+nbR0jsXNxNbED6qA=
+			U8u6JjssCl9Sl1d1aKjcPKRtnW9XaB1cMA9FEHBT5UI=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFacetec.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
