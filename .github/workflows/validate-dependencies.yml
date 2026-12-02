@@ -4,6 +4,15 @@ on:
   pull_request:
     branches:
       - main
+    # So roda quando algo que afeta a distribuicao dos xcframeworks muda.
+    # O proprio workflow e o script de consistencia tambem entram para que
+    # alteracoes na validacao sejam testadas no PR que as introduz.
+    paths:
+      - "Frameworks/**"
+      - "*.podspec"
+      - "Package.swift"
+      - "Scripts/ci/check_dependency_consistency.rb"
+      - ".github/workflows/validate-dependencies.yml"
 
 concurrency:
   group: validate-dependencies-${{ github.event.pull_request.number }}
