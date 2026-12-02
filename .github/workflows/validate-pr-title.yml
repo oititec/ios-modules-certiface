@@ -1,0 +1,43 @@
+name: Validate PR title
+
+on:
+  pull_request:
+    branches:
+      - main
+    # "edited" faz a checagem rodar novamente quando o titulo e corrigido
+    types: [opened, edited, reopened, synchronize]
+
+concurrency:
+  group: validate-pr-title-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  # O titulo do PR vira a mensagem do commit no squash merge, entao ele precisa
+  # seguir o padrao "[XXXX] <TITLE>", onde XXXX e o numero do PBI na Sprint do
+  # Azure DevOps. Ex.: "[33496] Add remote assets download".
+  pr-title:
+    name: PR title format
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate PR title
+        env:
+          # Passado via env (e nao interpolado no script) para evitar injecao
+          # de comandos atraves do titulo do PR.
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if printf '%s\n' "$PR_TITLE" | grep -Eq '^\[[0-9]+\] [^[:space:]].*$'; then
+            echo "PR title is valid: $PR_TITLE"
+            exit 0
+          fi
+
+          echo "::error title=Invalid PR title::PR title must follow the pattern '[XXXX] <TITLE>', where XXXX is the PBI number in the Azure Sprint. Example: '[33496] Add remote assets download'"
+          {
+            echo "### ❌ Invalid PR title"
+            echo
+            echo "\`$PR_TITLE\`"
+            echo
+            echo "PR title must follow the pattern \`[XXXX] <TITLE>\`, where \`XXXX\` is the PBI number in the Azure Sprint."
+            echo
+            echo "Example: \`[33496] Add remote assets download\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 1
