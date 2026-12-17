@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		NqPAPf/WRjP6w5wJTWqXx2+rHyQ=
+		5fzd287PCpkoT/prBquFoPz7Dug=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		JuIJswVSk+V3n8iCJowKwNG+4Xg=
+		8/gEZ43R7l35oLo6Zq/6l1MqKio=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		v0rnyrrbZM3UomKkiFtDpFou/KA=
+		8zr/3PdaanjGqYtA08YXlu70Vv8=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		JuIJswVSk+V3n8iCJowKwNG+4Xg=
+		8/gEZ43R7l35oLo6Zq/6l1MqKio=
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		epkJcGz7/GTCK/lMFR6QIJWgJKs=
+		uNq/0rc7hGMVHds3EdDM9f/44U0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			txO4zSTAFd171qMFw+4SZ8NOeMAidauYohRE6GJtW1s=
+			JGZiq2+oHj3j2agGRmhLW0GPNixFauwnPlBRJyaVqNQ=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VpMZYuVRA1D3wr7gRuhB4wnDlt9GHSZplHgB/zlIqZ8=
+			U/cufE2E27sqC6jCjfwjE8mqGzDOpVxAfNmAODT0q90=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			txO4zSTAFd171qMFw+4SZ8NOeMAidauYohRE6GJtW1s=
+			JGZiq2+oHj3j2agGRmhLW0GPNixFauwnPlBRJyaVqNQ=
 			</data>
 		</dict>
 		<key>Modules/CertifaceFortface.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5aXBBEt+qlk1r3n1Nz8Q6mBjmdMeTOrsFF2UvzQXpIc=
+			o89928tohHBVXnrQLb5whFz/dIknLoZue1ZUD169Poc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
