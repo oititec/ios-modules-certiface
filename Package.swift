@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let version = "4.3.0"
+let version = "4.3.1"
 
 let package = Package(
     name: "CertifaceSDK",
