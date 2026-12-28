@@ -5,9 +5,11 @@ PODS:
     - CFFortfaceSDK (= 1.13.0)
     - iProov (= 12.5.0)
     - OILiveness3D_FT (= 9.7.142)
+    - Shield-Ptr (= 2.1.0)
   - CFFortfaceSDK (1.13.0)
   - iProov (12.5.0)
   - OILiveness3D_FT (9.7.142)
+  - Shield-Ptr (2.1.0)
 
 DEPENDENCIES:
   - CertifaceModules (from `../`)
@@ -19,6 +21,7 @@ SPEC REPOS:
     - OILiveness3D_FT
   trunk:
     - iProov
+    - Shield-Ptr
 
 EXTERNAL SOURCES:
   CertifaceModules:
@@ -28,10 +31,11 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   CertifaceModules: a64dc860de00edeca88f0e6e42ada249633cb364
-  CertifaceSDK: f662c378c13e5ee1e30bad758595c29665b6f37f
+  CertifaceSDK: 2cdb73b9c0a2c21a509b051a2b8820ce22e49537
   CFFortfaceSDK: 0f62b24e4395da769f7c43aedbe485979d5c6ec5
   iProov: 17b75b5b2ceb6615cf6f7e835f30a773f28b1644
   OILiveness3D_FT: 21eda892b2f10d334afbadcfb0ae2d539843de5a
+  Shield-Ptr: e716cbc15d1385bfdf188115608a02f1ceea601d
 
 PODFILE CHECKSUM: cbf184871017dfe025135cc8d41783d5efa280f3
 

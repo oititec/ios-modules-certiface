@@ -4,9 +4,9 @@ on:
   pull_request:
     branches:
       - main
-    # So roda quando algo que afeta a distribuicao dos xcframeworks muda.
-    # O proprio workflow e o script de consistencia tambem entram para que
-    # alteracoes na validacao sejam testadas no PR que as introduz.
+    # Only runs when something that affects the xcframeworks distribution changes.
+    # The workflow itself and the consistency script are included too, so that
+    # changes to the validation are tested in the PR that introduces them.
     paths:
       - "Frameworks/**"
       - "*.podspec"
@@ -19,16 +19,22 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # "latest-stable" evita que o pipeline fique preso a uma versao de Xcode
-  # que pode deixar de existir no runner. Fixe uma versao especifica (ex.: "16.2")
-  # se o time precisar de reprodutibilidade estrita.
+  # "latest-stable" keeps the pipeline from being pinned to an Xcode version
+  # that may no longer exist on the runner. Pin a specific version (e.g.: "16.2")
+  # if the team needs strict reproducibility.
   XCODE_VERSION: "latest-stable"
 
 jobs:
-  # Checagem rapida e estrutural: todo .xcframework vendorizado num .podspec
-  # precisa ter um binaryTarget equivalente no Package.swift (e vice-versa).
-  # E o que teria pego, por exemplo, a falta do CertifaceFortface/CFFortface
-  # como dependencia do Package.swift.
+  # Quick structural check: every .xcframework vendored in a .podspec must
+  # have a matching binaryTarget in Package.swift (and vice versa).
+  # This is what would have caught, for example, CertifaceFortface/CFFortface
+  # missing as a dependency in Package.swift.
+  # It also checks the runtime linkage of each vendored binary: every @rpath
+  # framework it loads must be shipped by the .podspec and by the SPM product
+  # that distribute it (e.g.: ShieldPtr via 'Shield-Ptr' and shield-ptr-spm),
+  # and each external dependency must have the same version in the .podspec
+  # files and in Package.swift. The build jobs don't catch this: the app only
+  # breaks at launch ("dyld: Library not loaded").
   consistency-check:
     name: Podspec ↔ Package.swift consistency
     runs-on: macos-latest
@@ -44,9 +50,9 @@ jobs:
       - name: Run consistency check
         run: ruby Scripts/ci/check_dependency_consistency.rb
 
-  # Valida que o Package.swift resolve e que cada produto da lib compila
-  # tanto para dispositivo (ios-arm64) quanto para simulador
-  # (ios-arm64_x86_64-simulator), os mesmos slices publicados nos xcframeworks.
+  # Validates that Package.swift resolves and that each library product builds
+  # for both device (ios-arm64) and simulator (ios-arm64_x86_64-simulator),
+  # the same slices published in the xcframeworks.
   spm-build:
     name: Swift Package Manager install
     needs: consistency-check
@@ -81,9 +87,9 @@ jobs:
             -derivedDataPath .build/derivedData \
             CODE_SIGNING_ALLOWED=NO
 
-  # Valida que cada .podspec instala corretamente via CocoaPods, incluindo a
-  # resolucao de todas as dependencias externas (CFFortfaceSDK, OILiveness3D_FT,
-  # iProov, etc) a partir dos spec repos usados pelo projeto.
+  # Validates that each .podspec installs correctly via CocoaPods, including
+  # resolving all external dependencies (CFFortfaceSDK, OILiveness3D_FT,
+  # iProov, etc.) from the spec repos used by the project.
   cocoapods-lint:
     name: CocoaPods lint (${{ matrix.podspec }})
     needs: consistency-check
