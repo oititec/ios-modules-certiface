@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let version = "4.3.1"
+let version = "4.3.2"
 
 let package = Package(
     name: "CertifaceSDK",
@@ -30,7 +30,11 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/oititec/ios-certiface-fortface.git",
-            exact: "1.9.0"
+            exact: "1.13.0"
+        ),
+        .package(
+            url: "https://github.com/shield-ai-technology/shield-ptr-spm.git",
+            exact: "2.1.0"
         )
     ],
     targets: [
@@ -48,6 +52,7 @@ let package = Package(
                 .product(name: "iProov", package: "ios"),
                 .product(name: "FaceTecSDK", package: "ios-liveness3d-ft"),
                 .product(name: "Fortface", package: "ios-certiface-fortface"),
+                .product(name: "ShieldPtr", package: "shield-ptr-spm"),
 
                 .target(name: "CertifaceComponents"),
                 .target(name: "CertifaceUtils"),
